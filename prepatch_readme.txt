@@ -172,6 +172,11 @@ The situation with older solo adventures is similar to that of tavern brawls, as
 [05] Changelog
 ----------
 
+### 2026-12-01
+
+- Updated to Hearthstone version 37.2.0.258741 (contributed by Endefx)
+- Fixed a bug where the mod could get stuck on the assemble screen in some cases (Contributed by Fuli a)
+
 ### 2026-10-14
 
 - Updated to Hearthstone version 37.0.0.254477 (contributed by Endefx)
